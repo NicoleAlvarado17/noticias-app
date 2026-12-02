@@ -51,7 +51,8 @@ class _DetallePageWidgetState extends State<DetallePageWidget> {
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
         appBar: AppBar(
           backgroundColor: FlutterFlowTheme.of(context).primary,
-          automaticallyImplyLeading: false,
+          iconTheme: IconThemeData(color: Colors.white),
+          automaticallyImplyLeading: true,
           title: Text(
             'Detalle de la noticia\n',
             style: FlutterFlowTheme.of(context).headlineMedium.override(
