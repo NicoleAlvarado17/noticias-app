@@ -52,7 +52,8 @@ class _NoticiasPageWidgetState extends State<NoticiasPageWidget> {
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
         appBar: AppBar(
           backgroundColor: FlutterFlowTheme.of(context).primary,
-          automaticallyImplyLeading: false,
+          iconTheme: IconThemeData(color: Colors.white),
+          automaticallyImplyLeading: true,
           title: Text(
             'Noticias',
             style: FlutterFlowTheme.of(context).headlineMedium.override(
