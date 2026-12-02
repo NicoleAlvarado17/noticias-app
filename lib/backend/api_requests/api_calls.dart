@@ -34,7 +34,7 @@ class GetNoticiasCall {
 
   static List? resultados(dynamic response) => getJsonField(
         response,
-        r'''$.results''',
+        r'''$.results[?(@.news_site != 'NASASpaceflight' && @.news_site != 'European Spaceflight' && @.news_site != 'SpacePolicyOnline.com' && @.news_site != 'ESA')]''',
         true,
       ) as List?;
   static List<String>? titulo(dynamic response) => (getJsonField(
