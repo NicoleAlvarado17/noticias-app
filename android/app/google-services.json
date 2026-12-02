@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111306893770",
+    "project_id": "noticias-app-57wp0p",
+    "storage_bucket": "noticias-app-57wp0p.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111306893770:android:058418f3ca1aa92d414733",
+        "android_client_info": {
+          "package_name": "com.mycompany.noticiasapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_4NE0FaIrH3JXkjcNoELWJ_6joiRF-mw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
